@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="GreenLeaf Garden Services helps you create and maintain beautiful outdoor spaces.">
+  <title>GreenLeaf Garden Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="GreenLeaf home"><span class="brand-mark">✿</span> GreenLeaf<span class="brand-light"> Garden Services</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav" aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a class="nav-cta" href="#booking">Book a service</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">GROW A GREENER TOMORROW</p>
+        <h1>Make room for a <span>beautiful garden.</span></h1>
+        <p class="hero-copy">Thoughtful garden care and outdoor design to help your space flourish, one season at a time.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#booking">Book a service</a><a class="text-link" href="#services">Explore services →</a></div>
+      </div>
+      <div class="hero-art" role="img" aria-label="Illustration of a leafy garden"><div class="sun"></div><div class="plant plant-one">✿</div><div class="plant plant-two">❧</div><div class="plant plant-three">♣</div><div class="garden-label">A little more green, every day.</div></div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="section-heading"><p class="eyebrow">WHAT WE DO</p><h2>Care for every corner</h2><p>Choose the support your outdoor space needs.</p></div>
+      <div class="service-grid">
+        <article class="service-card"><div class="service-icon">✂</div><h3>Lawn Mowing</h3><p>Neat, healthy lawns with regular mowing and tidy edges.</p><button class="service-book" data-service="Lawn Mowing">Book this service →</button></article>
+        <article class="service-card"><div class="service-icon">❀</div><h3>Garden Design</h3><p>Plan a welcoming garden that suits your space and style.</p><button class="service-book" data-service="Garden Design">Book this service →</button></article>
+        <article class="service-card"><div class="service-icon">♧</div><h3>Planting</h3><p>Add colour and life with carefully selected plants.</p><button class="service-book" data-service="Planting">Book this service →</button></article>
+        <article class="service-card"><div class="service-icon">⌁</div><h3>Garden Clean-up</h3><p>Clear leaves, trim overgrowth and refresh your outdoor area.</p><button class="service-book" data-service="Garden Clean-up">Book this service →</button></article>
+      </div>
+    </section>
+
+    <section class="about-section" id="about"><div><p class="eyebrow">ROOTED IN CARE</p><h2>Your garden, our green thumb.</h2></div><p>GreenLeaf Garden Services makes garden care simple. We listen to what your space needs, recommend practical solutions and help you enjoy the outdoors.</p></section>
+
+    <section class="booking-section" id="booking">
+      <div class="booking-intro"><p class="eyebrow">LET'S GET GROWING</p><h2>Book your garden service</h2><p>Complete the form and our team will be in touch to confirm the details.</p><div class="contact-note">✿ Friendly service · Thoughtful care · Greener spaces</div></div>
+      <form id="bookingForm" class="booking-form">
+        <label for="fullName">Full name</label><input id="fullName" name="fullName" autocomplete="name" required placeholder="Your full name">
+        <label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+        <label for="service">Choose a service</label><select id="service" name="service" required><option value="">Select a service</option><option>Lawn Mowing</option><option>Garden Design</option><option>Planting</option><option>Garden Clean-up</option></select>
+        <label for="date">Preferred date</label><input id="date" name="date" type="date" required>
+        <label for="details">Additional details <span class="optional">(optional)</span></label><textarea id="details" name="details" rows="3" placeholder="Tell us a little about your garden"></textarea>
+        <button class="button button-primary submit-button" type="submit">Send booking request</button>
+        <p class="form-note">Demo project: this form displays a confirmation on this page and does not send personal information to a server.</p>
+      </form>
+      <div class="confirmation" id="confirmation" role="status" aria-live="polite" hidden><div class="success-icon">✓</div><p class="eyebrow">REQUEST RECEIVED</p><h2>Thank you for choosing GreenLeaf!</h2><p id="confirmationText">Your booking request has been recorded in this demo.</p><button class="button button-primary" id="newBooking">Make another booking</button></div>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">✿</span> GreenLeaf</a><p>Growing greener spaces, together.</p><small>© <span id="year"></span> GreenLeaf Garden Services · Student UI/UX prototype</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
